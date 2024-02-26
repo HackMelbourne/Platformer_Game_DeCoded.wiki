@@ -1,4 +1,5 @@
 # DECODED2024
+0. OOP and PyGame
 1. Making the level
 2. Physics and player creation
 3. Collision detection
