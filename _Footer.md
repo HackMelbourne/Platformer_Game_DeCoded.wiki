@@ -1,6 +1,8 @@
+For Section 1 Making levels
+
 Classes that have not been mentioned:
 - Player
-= Enemy
+- Enemy
 
 Methods not been mentioned:
 - horizontal_enemy_collision
