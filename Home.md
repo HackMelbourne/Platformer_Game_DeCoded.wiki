@@ -27,7 +27,7 @@
   * Code for the Chess game being created
 > Claire, Dhruv, Abhi, Edbert and Aye contributed to the codebase
 
-**Special thanks to Anshan for helping the team run through the entire codebase and spotting errors ✅ **
+__Special thanks to Anshan for helping the team run through the entire codebase and spotting errors ✅__
 
 ## Section 0 - OOP and PyGame
 > Documentation by Claire
