@@ -30,7 +30,7 @@
 __Special thanks to Anshan for helping the team run through the entire codebase and spotting errors ✅__
 
 ## Section 0 - OOP and PyGame
-> Documentation by Claire
+> Documentation by Claire, Aye
 * [📔Participant Workbook](https://github.com/HackMelbourne/Platformer_Game_DeCoded/wiki/0.-OOP-and-PyGame)
 
 ## Section 1 - Making the level
