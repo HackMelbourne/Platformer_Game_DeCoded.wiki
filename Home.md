@@ -24,7 +24,7 @@
 * This repository contains:
   * Participant Workbook
     * each workbook consists of multiple subsections that breaks down an idea into smaller parts 🔧 . Follow through this wiki 📖  and you will be able to build this program from scratch and read about why certain code is written in certain way in certain places 🙂 .
-  * Code for the Chess game being created
+  * Code for the Platformer game being created
 > Claire, Dhruv, Abhi, Edbert and Aye contributed to the codebase
 
 __Special thanks to Anshan for helping the team run through the entire codebase and spotting errors ✅__
